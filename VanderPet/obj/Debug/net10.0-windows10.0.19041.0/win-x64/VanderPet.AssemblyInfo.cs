@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VanderPet")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+a74f458cd0dabc1c5ba0403974bf5838b3bc05cd")]
 [assembly: System.Reflection.AssemblyProductAttribute("VanderPet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VanderPet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

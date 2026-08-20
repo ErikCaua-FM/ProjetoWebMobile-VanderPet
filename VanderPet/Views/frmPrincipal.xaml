@@ -15,7 +15,7 @@
         
         <Image
             Source="vanderpet.jpeg"
-            HeightRequest="185"
+            HeightRequest="350"
             Aspect="AspectFit"
             SemanticProperties.Description="Vanderlei com seus clientes" />
 
