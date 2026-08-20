@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc6407af69d3cda87f2b" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="VanderPet.MainActivity, VanderPet">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc6407af69d3cda87f2b" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="VanderPet.MainApplication, VanderPet" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="VanderPet" module-name="VanderPet.dll">
+    <type assembly-qualified-name="VanderPet.MainActivity, VanderPet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="vanderpet.MainActivity" java-key="crc6407af69d3cda87f2b.MainActivity" managed-key="VanderPet.MainActivity" partial-assembly-qualified-name="VanderPet.MainActivity, VanderPet" />
+    <type assembly-qualified-name="VanderPet.MainApplication, VanderPet, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="vanderpet.MainApplication" java-key="crc6407af69d3cda87f2b.MainApplication" managed-key="VanderPet.MainApplication" partial-assembly-qualified-name="VanderPet.MainApplication, VanderPet" />
+  </acw-types>
+</api>

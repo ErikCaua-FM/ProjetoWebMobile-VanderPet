@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="VanderPet" mvid="2a4ded8d478841baaebf0b30e5d2724c">
+  <java-to-managed>
+    <entry java-name="crc6407af69d3cda87f2b/MainActivity" managed-name="VanderPet.MainActivity, VanderPet" managed-type-token-id="33554441" />
+    <entry java-name="crc6407af69d3cda87f2b/MainApplication" managed-name="VanderPet.MainApplication, VanderPet" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6407af69d3cda87f2b/MainActivity" managed-name="VanderPet.MainActivity, VanderPet" managed-type-token-id="33554441" />
+    <entry java-name="crc6407af69d3cda87f2b/MainApplication" managed-name="VanderPet.MainApplication, VanderPet" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

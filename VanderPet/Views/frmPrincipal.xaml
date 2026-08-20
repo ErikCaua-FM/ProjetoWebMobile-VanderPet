@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VanderPet.Views.frmPrincipal"
+             Title="VanderPet">
+    <VerticalStackLayout Padding="30,0"
+                         Spacing="25">
+        <Label 
+            Text="VANDERPET"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontFamily="ShareTechRegular"
+            TextColor="{StaticResource White}"
+            FontSize="Large"/>
+        
+        <Image
+            Source="vanderpet.jpeg"
+            HeightRequest="185"
+            Aspect="AspectFit"
+            SemanticProperties.Description="Vanderlei com seus clientes" />
+
+        <Button x:Name="btnLogin"
+                Text="Login"
+                BackgroundColor="White"
+                TextColor="Black"
+                BorderColor="White"/>
+        <Button x:Name="btnCadPets"
+                Text="Pets"
+                Clicked="abrirCadPets"
+                BackgroundColor="White"
+                TextColor="Black"
+                BorderColor="White"/>
+    </VerticalStackLayout>
+</ContentPage>

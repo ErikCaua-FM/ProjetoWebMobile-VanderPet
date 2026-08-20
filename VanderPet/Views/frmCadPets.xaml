@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="VanderPet.Views.frmCadPets"
+             Title="Cadastro de Pets">
+    <VerticalStackLayout Padding="30,0"
+                         Spacing="25">
+
+        <Label Text="ID: "/>
+        <Entry x:Name="idPet"></Entry>
+
+        <Label Text="Nome: "/>
+        <Entry x:Name="nomePet"></Entry>
+
+        <HorizontalStackLayout Spacing="5">
+            <Label Text="Espécie: "
+                   VerticalOptions="Center"/>
+            <Picker x:Name="especiePet"
+                    WidthRequest="180"
+                    VerticalOptions="Center"></Picker>
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout Spacing="5">
+            <Label Text="Raça: "
+                   VerticalOptions="Center"/>
+            <Picker x:Name="racaPet"
+                    WidthRequest="180"
+                    VerticalOptions="Center"></Picker>
+        </HorizontalStackLayout>
+
+        <Label Text="Peso:"/>
+        <Entry x:Name="pesoPet"></Entry>
+
+        <Label Text="Data de Nascimento: "/>
+        <Entry x:Name="dataNascimentoPet"></Entry>
+
+        <HorizontalStackLayout Spacing="5">
+            <Label Text="Idade: "
+                   VerticalOptions="Center"/>
+            <Button x:Name="btnCalcIdade"
+                    Text="Calcular"
+                    BackgroundColor="White"
+                    TextColor="Black"
+                    BorderColor="White"
+                    VerticalOptions="Center"/>
+            <Label Text="" VerticalOptions="Center" x:Name="idadeCalculada"></Label>
+        </HorizontalStackLayout>
+
+        <Grid ColumnDefinitions="*,*">
+            <Button x:Name="btnVoltar"
+                    Text="Voltar"
+                    Clicked="voltarFrmPrincipal"
+                    Grid.Column="0"
+                    HorizontalOptions="Start"/>
+
+            <Button x:Name="btnSalvar"
+                    Text="Salvar"
+                    Grid.Column="1"
+                    HorizontalOptions="End"/>
+
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>
